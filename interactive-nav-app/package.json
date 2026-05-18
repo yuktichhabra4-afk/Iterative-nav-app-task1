@@ -1,0 +1,24 @@
+{
+  "name": "interactive-nav-app",
+  "version": "1.0.0",
+  "description": "A simple interactive navigation menu that changes style on scroll and hover.",
+  "main": "src/index.html",
+  "scripts": {
+    "start": "live-server ./src",
+    "build": "echo 'Build step can be added here.'"
+  },
+  "keywords": [
+    "navigation",
+    "menu",
+    "interactive",
+    "scroll",
+    "hover"
+  ],
+  "author": "Yukti",
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": {
+    "live-server": "^1.2.1"
+  },
+  "homepage": "index.html"
+}

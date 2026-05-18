@@ -1,0 +1,123 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+}
+
+nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    display: flex;
+    justify-content: space-between;
+    background-color: #333;
+    color: white;
+    padding: 15px;
+    transition: background-color 0.3s, padding 0.3s;
+    z-index: 1000;
+    align-items: center;
+}
+
+nav.scrolled {
+    background-color: #222;
+    padding: 10px;
+}
+
+.logo {
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+    margin-left: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 15px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+nav a:hover {
+    background-color: #555;
+    color: #fff;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+}
+
+nav ul li {
+    margin: 0 10px;
+}
+
+.content {
+    padding-top: 80px;
+    text-align: center;
+}
+
+section {
+    height: 100vh;
+    padding: 20px;
+}
+
+#home {
+    background-color: #ffffff;
+}
+
+#about {
+    background-color: #e8e8e8;
+}
+
+#services {
+    background-color: #dcdcdc;
+}
+
+#contact {
+    background-color: #cfcfcf;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    max-width: 400px;
+}
+
+input, textarea {
+    margin: 10px 0;
+    padding: 10px;
+    border: 1px solid #999;
+    border-radius: 5px;
+}
+
+button {
+    padding: 10px;
+    background-color: #333;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #555;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #333;
+    color: white;
+} 
+
+h1, h2 {
+    color: #333;
+}
+
+p {
+    line-height: 1.6;
+}
